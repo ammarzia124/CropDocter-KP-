@@ -1,0 +1,20 @@
+# Secrets - never upload these
+.env
+.streamlit/secrets.toml
+*serviceAccount*.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Private test photos
+test_photos/
+
+# Editors and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

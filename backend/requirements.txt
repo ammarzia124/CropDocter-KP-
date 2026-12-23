@@ -1,0 +1,11 @@
+# The API
+fastapi>=0.168,<0.169
+uvicorn>=0.58,<0.59
+python-multipart>=0.0.37,<0.1
+firebase-admin>=7.8,<8
+# Needed by core/ (keep the same as requirements.txt in the repo root)
+google-genai>=3.12,<4
+opencv-python-headless>=5.1,<6
+numpy>=2.0,<3
+pillow>=12.0
+python-dotenv>=1.0,<2

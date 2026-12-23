@@ -1,0 +1,21 @@
+# For training on your computer or on Google Colab.
+# The backend server does NOT need all of this: local_model.py only needs onnxruntime and numpy
+# on top of what core/ already uses.
+
+# Training
+torch>=2.9
+torchvision>=0.24
+# Export
+onnx>=1.19
+onnxscript>=0.5
+onnxruntime>=1.23
+# Photo checks (same as the app)
+opencv-python-headless>=5.1,<6
+numpy>=2.0,<3
+pillow>=12.0
+pyyaml>=6.0
+# Needed because we reuse core/ (the app's own rules)
+google-genai>=3.12,<4
+python-dotenv>=1.0,<2
+# Tests
+pytest>=9.0,<10

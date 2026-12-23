@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CropDoctor KP: Expert panel</title>
+  <link rel="stylesheet" href="/panel/panel.css">
+  <script src="/panel/panel.js" defer></script>
+</head>
+<body>
+  <header><h1>CropDoctor KP <span>Expert panel</span></h1><button id="logout" hidden>Sign out</button></header>
+  <p id="message" role="alert" hidden></p>
+
+  <form id="login">
+    <h2>Sign in</h2>
+    <label data-real>Email <input name="email" type="email" autocomplete="username"></label>
+    <label data-real>Password <input name="password" type="password" autocomplete="current-password"></label>
+    <label data-dev hidden>Test expert name <input name="uid" value="drkhan" pattern="[A-Za-z0-9_\-]+"></label>
+    <button class="primary">Sign in</button>
+  </form>
+
+  <main id="panel" hidden>
+    <nav>
+      <button id="refresh">Refresh</button>
+      <h2>Waiting for you</h2><ul id="open"></ul>
+      <h2>Answered</h2><ul id="answered"></ul>
+    </nav>
+    <section id="case" aria-live="polite"><p>Choose a case.</p></section>
+  </main>
+</body>
+</html>

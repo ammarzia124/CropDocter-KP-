@@ -1,0 +1,12 @@
+# Web app
+streamlit>=1.69,<2
+# AI vision model (Google Gemini, official SDK). Includes httpx2.
+google-genai>=3.12,<4
+# Photo checks. "headless" = no desktop window libraries, needed on servers.
+opencv-python-headless>=5.1,<6
+numpy>=2.0,<3
+pillow>=12.0
+# Reads the .env file on your computer
+python-dotenv>=1.0,<2
+# Tests
+pytest>=9.0,<10

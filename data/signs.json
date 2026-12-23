@@ -1,0 +1,23 @@
+{
+  "_review": "Urdu and Pashto: needs review by a native speaker",
+  "brown_spots": {"en": "Brown spots", "ur": "بھورے دھبے", "ps": "نسواري داغونه"},
+  "dark_wet_patches": {"en": "Dark patches that look wet", "ur": "گہرے دھبے جو گیلے لگتے ہیں", "ps": "تور داغونه چې لامده ښکاري"},
+  "ring_spots": {"en": "Spots with rings inside", "ur": "دھبوں کے اندر گول دائرے", "ps": "داغونه چې دننه ګردې کړۍ لري"},
+  "small_round_spots": {"en": "Many small round spots", "ur": "بہت سے چھوٹے گول دھبے", "ps": "ډېر واړه ګرد داغونه"},
+  "yellow_leaves": {"en": "Yellow leaves", "ur": "پیلے پتے", "ps": "ژېړې پاڼې"},
+  "yellow_lines": {"en": "Yellow lines on the leaf", "ur": "پتے پر پیلی لکیریں", "ps": "په پاڼه ژېړې کرښې"},
+  "rust_powder": {"en": "Orange or brown powder", "ur": "نارنجی یا بھورا پاؤڈر", "ps": "نارنجي یا نسواري پوډر"},
+  "white_powder": {"en": "White powder", "ur": "سفید پاؤڈر", "ps": "سپین پوډر"},
+  "white_mould": {"en": "White mould", "ur": "سفید پھپھوندی", "ps": "سپین پوپنک"},
+  "black_powder": {"en": "Black powder on the ear", "ur": "بالی پر کالا پاؤڈر", "ps": "په وږي تور پوډر"},
+  "curled_leaves": {"en": "Curled leaves", "ur": "مڑے ہوئے پتے", "ps": "تاو شوې پاڼې"},
+  "small_leaves": {"en": "Small leaves or short plant", "ur": "چھوٹے پتے یا چھوٹا پودا", "ps": "وړې پاڼې یا لنډ بوټی"},
+  "dry_leaves": {"en": "Dry leaves", "ur": "سوکھے پتے", "ps": "وچې پاڼې"},
+  "dark_stem": {"en": "Dark or black stem", "ur": "گہرا یا کالا تنا", "ps": "تور ډنډر"},
+  "wilting": {"en": "Drooping plant", "ur": "مرجھایا ہوا پودا", "ps": "مړاوی بوټی"},
+  "fruit_spots": {"en": "Spots on the fruit", "ur": "پھل پر دھبے", "ps": "په مېوه داغونه"},
+  "rough_skin": {"en": "Rough patches on the potato", "ur": "آلو پر کھردرے دھبے", "ps": "په الو زیږ داغونه"},
+  "rot": {"en": "Soft, rotting parts", "ur": "نرم اور سڑے ہوئے حصے", "ps": "نرمې او خوسا شوې برخې"},
+  "holes": {"en": "Holes in the leaves", "ur": "پتوں میں سوراخ", "ps": "په پاڼو کې سوري"},
+  "clean_leaves": {"en": "Clean green leaves", "ur": "صاف سبز پتے", "ps": "پاکې شنې پاڼې"}
+}

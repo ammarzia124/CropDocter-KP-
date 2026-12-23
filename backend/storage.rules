@@ -1,0 +1,17 @@
+rules_version = '2';
+
+// Only the API uploads and deletes photos (the Admin SDK skips these rules).
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /photos/{uid}/{fileName} {
+      function isAssignedExpert() {
+        let id = fileName.split('[.]')[0];
+        let expertId = firestore.get(
+            /databases/(default)/documents/expert_requests/$(id)).data.expert_id;
+        return request.auth.token.role == 'expert' && request.auth.uid == expertId;
+      }
+      // "get" and not "read": nobody can list the photos.
+      allow get: if request.auth != null && (request.auth.uid == uid || isAssignedExpert());
+    }
+  }
+}

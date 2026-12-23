@@ -1,0 +1,9 @@
+# Docker uses this file together with backend/Dockerfile.
+*
+!core/
+!data/
+!backend/
+backend/tests/
+**/__pycache__/
+**/.env
+**/*serviceAccount*.json

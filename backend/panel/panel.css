@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font: 17px/1.5 system-ui, "Noto Naskh Arabic", sans-serif; background: #FBF8F1; color: #24301F; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .7rem 1rem; background: #2E6B34; color: #fff; }
+h1 { font-size: 1.25rem; margin: 0; } h1 span { font-weight: 400; }
+h2 { font-size: 1.05rem; margin: 1rem 0 .4rem; }
+button, input, select, textarea { font: inherit; padding: .6rem .8rem; border: 1px solid #A89C7F; border-radius: 8px; background: #fff; color: inherit; }
+button { cursor: pointer; min-height: 2.8rem; } button:disabled { opacity: .5; }
+.primary { background: #2E6B34; color: #fff; border-color: #2E6B34; font-weight: 700; }
+#logout { color: #24301F; }
+#message { margin: 1rem; padding: .7rem 1rem; background: #FFF1D6; border-left: 6px solid #A85B00; }
+form { display: grid; gap: .8rem; } form label { display: grid; gap: .25rem; font-weight: 600; }
+#login { max-width: 24rem; margin: 2rem auto; padding: 1.2rem; background: #fff; border: 1px solid #DDD3BC; border-radius: 12px; }
+main { display: grid; grid-template-columns: 18rem 1fr; gap: 1rem; padding: 1rem; max-width: 70rem; margin: auto; }
+nav ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+nav li button { width: 100%; text-align: start; } nav li button[aria-current=true] { border: 2px solid #2E6B34; background: #E8F1E4; }
+#case { background: #fff; border: 1px solid #DDD3BC; border-radius: 12px; padding: 1.2rem; min-width: 0; overflow-wrap: anywhere; }
+#case img { max-width: 100%; max-height: 60vh; border-radius: 8px; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: .3rem 1rem; } dt { font-weight: 700; } dd { margin: 0; }
+.quote { white-space: pre-wrap; background: #F5F0E3; padding: .7rem 1rem; border-radius: 8px; }
+@media (max-width: 720px) { main { grid-template-columns: 1fr; } }

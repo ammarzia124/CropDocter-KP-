@@ -1,0 +1,20 @@
+# Settings for training. Copy this file and change the copy when you try something new.
+# Every run saves its own copy of these settings.
+run_dir: training/runs/first       # results go here
+splits: training/data/splits.csv   # made by prepare_data.py
+images: photos                     # the folder with the photos
+
+seed: 42
+model: mobilenet_v3_large          # or mobilenet_v3_small, efficientnet_b0
+pretrained: true                   # start from a model that already knows shapes and colours
+image_size: 224
+
+batch_size: 32
+frozen_epochs: 3                   # first train only the new last layer
+epochs: 20                         # total, including the frozen ones
+patience: 5                        # stop when there is no improvement for this many epochs
+learning_rate: 0.001               # for the new last layer
+finetune_learning_rate: 0.0001     # for the whole model afterwards
+weight_decay: 0.01
+max_class_weight: 5.0              # limit, so that a tiny class does not take over
+workers: 2                         # processes that load photos; use 0 on Windows if it hangs

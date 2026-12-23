@@ -1,0 +1,4 @@
+# For the tests: everything in requirements.txt plus pytest. httpx2 is used by FastAPI's TestClient.
+-r requirements.txt
+pytest>=9.0,<10
+httpx2>=2.18,<3

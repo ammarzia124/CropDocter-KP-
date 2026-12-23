@@ -1,0 +1,13 @@
+{
+  "_review": "ur and ps: needs review by a native speaker",
+  "crops": [
+    {"id": "wheat", "name": {"en": "Wheat", "ur": "گندم", "ps": "غنم"}},
+    {"id": "tomato", "name": {"en": "Tomato", "ur": "ٹماٹر", "ps": "ټماټر"}},
+    {"id": "potato", "name": {"en": "Potato", "ur": "آلو", "ps": "الو"}},
+    {"id": "maize", "name": {"en": "Maize", "ur": "مکئی", "ps": "جوار"}},
+    {"id": "onion", "name": {"en": "Onion", "ur": "پیاز", "ps": "پیاز"}},
+    {"id": "peach", "name": {"en": "Peach", "ur": "آڑو", "ps": "شفتالو"}},
+    {"id": "citrus", "name": {"en": "Citrus", "ur": "مالٹا، کینو", "ps": "مالټه، کینو"}},
+    {"id": "chilli", "name": {"en": "Chilli", "ur": "مرچ", "ps": "مرچ"}}
+  ]
+}

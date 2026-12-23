@@ -1,0 +1,17 @@
+# Photos, datasets, trained weights and results never go into the repo.
+data/
+runs/
+exports/
+*.jpg
+*.JPG
+*.jpeg
+*.png
+*.webp
+*.zip
+*.csv
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+*.ort
+.ipynb_checkpoints/

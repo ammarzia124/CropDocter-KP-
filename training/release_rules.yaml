@@ -1,0 +1,134 @@
+# Minimum results before a crop is switched on.
+#
+# STATUS: SUGGESTIONS ONLY. NEEDS OWNER + AGRONOMIST APPROVAL.
+# These numbers are a starting point for a discussion. Nobody has approved them.
+#
+# All minimums are checked on KP FIELD photos only (test_field_kp), never on lab photos.
+#
+# To approve a crop, after reading report.md together:
+#   approved: true
+#   approved_by_owner: name of the owner
+#   approved_by_agronomist: name of the agronomist
+#   approved_model: the "version" from model.json. A new model needs a new approval.
+# "approved: true" is not enough alone: the crop must also pass every minimum.
+
+crops:
+  wheat:
+    approved: false                    # needs owner + agronomist approval
+    approved_by_owner: ""
+    approved_by_agronomist: ""
+    approved_model: ""
+    minimums:
+      photos_per_class: 50             # KP field test photos for every class of this crop
+      places_per_class: 5              # from at least this many different farms
+      precision: 0.80                  # for every class: when it says X, how often is it X?
+      recall: 0.80                     # for every class: how many of the X photos does it find?
+      shown_correct: 0.90              # answers the farmer sees that are right
+      shown_share: 0.50                # photos that get an answer, not "uncertain"
+      unknown_photos: 50               # KP field photos of other problems, crops or things
+      unknown_refused: 0.80            # those photos must not get a disease name
+
+  tomato:
+    approved: false                    # needs owner + agronomist approval
+    approved_by_owner: ""
+    approved_by_agronomist: ""
+    approved_model: ""
+    minimums:
+      photos_per_class: 50             # KP field test photos for every class of this crop
+      places_per_class: 5              # from at least this many different farms
+      precision: 0.80                  # for every class: when it says X, how often is it X?
+      recall: 0.80                     # for every class: how many of the X photos does it find?
+      shown_correct: 0.90              # answers the farmer sees that are right
+      shown_share: 0.50                # photos that get an answer, not "uncertain"
+      unknown_photos: 50               # KP field photos of other problems, crops or things
+      unknown_refused: 0.80            # those photos must not get a disease name
+
+  potato:
+    approved: false                    # needs owner + agronomist approval
+    approved_by_owner: ""
+    approved_by_agronomist: ""
+    approved_model: ""
+    minimums:
+      photos_per_class: 50             # KP field test photos for every class of this crop
+      places_per_class: 5              # from at least this many different farms
+      precision: 0.80                  # for every class: when it says X, how often is it X?
+      recall: 0.80                     # for every class: how many of the X photos does it find?
+      shown_correct: 0.90              # answers the farmer sees that are right
+      shown_share: 0.50                # photos that get an answer, not "uncertain"
+      unknown_photos: 50               # KP field photos of other problems, crops or things
+      unknown_refused: 0.80            # those photos must not get a disease name
+
+  maize:
+    approved: false                    # needs owner + agronomist approval
+    approved_by_owner: ""
+    approved_by_agronomist: ""
+    approved_model: ""
+    minimums:
+      photos_per_class: 50             # KP field test photos for every class of this crop
+      places_per_class: 5              # from at least this many different farms
+      precision: 0.80                  # for every class: when it says X, how often is it X?
+      recall: 0.80                     # for every class: how many of the X photos does it find?
+      shown_correct: 0.90              # answers the farmer sees that are right
+      shown_share: 0.50                # photos that get an answer, not "uncertain"
+      unknown_photos: 50               # KP field photos of other problems, crops or things
+      unknown_refused: 0.80            # those photos must not get a disease name
+
+  onion:
+    approved: false                    # needs owner + agronomist approval
+    approved_by_owner: ""
+    approved_by_agronomist: ""
+    approved_model: ""
+    minimums:
+      photos_per_class: 50             # KP field test photos for every class of this crop
+      places_per_class: 5              # from at least this many different farms
+      precision: 0.80                  # for every class: when it says X, how often is it X?
+      recall: 0.80                     # for every class: how many of the X photos does it find?
+      shown_correct: 0.90              # answers the farmer sees that are right
+      shown_share: 0.50                # photos that get an answer, not "uncertain"
+      unknown_photos: 50               # KP field photos of other problems, crops or things
+      unknown_refused: 0.80            # those photos must not get a disease name
+
+  peach:
+    approved: false                    # needs owner + agronomist approval
+    approved_by_owner: ""
+    approved_by_agronomist: ""
+    approved_model: ""
+    minimums:
+      photos_per_class: 50             # KP field test photos for every class of this crop
+      places_per_class: 5              # from at least this many different farms
+      precision: 0.80                  # for every class: when it says X, how often is it X?
+      recall: 0.80                     # for every class: how many of the X photos does it find?
+      shown_correct: 0.90              # answers the farmer sees that are right
+      shown_share: 0.50                # photos that get an answer, not "uncertain"
+      unknown_photos: 50               # KP field photos of other problems, crops or things
+      unknown_refused: 0.80            # those photos must not get a disease name
+
+  citrus:
+    approved: false                    # needs owner + agronomist approval
+    approved_by_owner: ""
+    approved_by_agronomist: ""
+    approved_model: ""
+    minimums:
+      photos_per_class: 50             # KP field test photos for every class of this crop
+      places_per_class: 5              # from at least this many different farms
+      precision: 0.80                  # for every class: when it says X, how often is it X?
+      recall: 0.80                     # for every class: how many of the X photos does it find?
+      shown_correct: 0.90              # answers the farmer sees that are right
+      shown_share: 0.50                # photos that get an answer, not "uncertain"
+      unknown_photos: 50               # KP field photos of other problems, crops or things
+      unknown_refused: 0.80            # those photos must not get a disease name
+
+  chilli:
+    approved: false                    # needs owner + agronomist approval
+    approved_by_owner: ""
+    approved_by_agronomist: ""
+    approved_model: ""
+    minimums:
+      photos_per_class: 50             # KP field test photos for every class of this crop
+      places_per_class: 5              # from at least this many different farms
+      precision: 0.80                  # for every class: when it says X, how often is it X?
+      recall: 0.80                     # for every class: how many of the X photos does it find?
+      shown_correct: 0.90              # answers the farmer sees that are right
+      shown_share: 0.50                # photos that get an answer, not "uncertain"
+      unknown_photos: 50               # KP field photos of other problems, crops or things
+      unknown_refused: 0.80            # those photos must not get a disease name

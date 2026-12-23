@@ -1,0 +1,1361 @@
+[
+  {
+    "id": "wheat_yellow_rust",
+    "crop": "wheat",
+    "name": {
+      "en": "Wheat yellow rust",
+      "ur": "گندم کی زرد کنگی",
+      "ps": "د غنمو ژیړ زنګ"
+    },
+    "cause": "fungus",
+    "symptoms": {
+      "en": [
+        "Small yellow spots stand in straight lines on the leaf.",
+        "Yellow powder comes off on your fingers.",
+        "It often comes in cool, wet weather.",
+        "Badly affected leaves turn yellow and dry early."
+      ],
+      "ur": [
+        "پتے پر چھوٹے پیلے دانے سیدھی قطاروں میں ہوتے ہیں۔",
+        "ہاتھ لگانے سے انگلیوں پر پیلا پاؤڈر لگتا ہے۔",
+        "یہ اکثر ٹھنڈے اور نم موسم میں آتی ہے۔",
+        "زیادہ متاثرہ پتے پیلے ہو کر جلدی سوکھ جاتے ہیں۔"
+      ],
+      "ps": [
+        "په پاڼه واړه ژېړې دانې په نېغو کرښو کې وي.",
+        "چې لاس پرې ووهئ، ژیړ پوډر په ګوتو لګي.",
+        "دا اکثر په یخ او لوند موسم کې راځي.",
+        "ډېرې خرابې شوې پاڼې ژېړې شي او وختي وچې شي."
+      ]
+    },
+    "severity_guide": {
+      "mild": "A few yellow lines on some leaves, in small patches of the field.",
+      "moderate": "Yellow lines on many leaves, and patches are spreading across the field.",
+      "severe": "Most leaves, including the top leaf, are covered in yellow powder or drying."
+    },
+    "organic_treatment": {
+      "en": [
+        "Talk to an agricultural expert quickly.",
+        "Farm care cannot cure rust once it is in the field.",
+        "Look at all parts of the field and tell your neighbours.",
+        "Do not water more than the crop needs."
+      ],
+      "ur": [
+        "جلدی زرعی ماہر سے بات کریں۔",
+        "کنگی لگ جائے تو صرف کھیت کی دیکھ بھال سے ختم نہیں ہوتی۔",
+        "کھیت کے ہر حصے کو دیکھیں اور پڑوسی کسانوں کو بتائیں۔",
+        "فصل کو ضرورت سے زیادہ پانی نہ دیں۔"
+      ],
+      "ps": [
+        "ژر د کرنې له ماهر سره خبرې وکړئ.",
+        "چې زنګ ولګي، نو یوازې د پټي په پالنه نه ختمېږي.",
+        "د پټي هره برخه وګورئ او ګاونډیانو زمیندارو ته ووایئ.",
+        "فصل ته له ضرورت نه زیاتې اوبه مه ورکوئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Grow resistant varieties advised by the local agriculture office.",
+        "Remove wheat plants that grow on their own before sowing.",
+        "Do not give too much nitrogen fertilizer.",
+        "Check the field every week, from winter until harvest."
+      ],
+      "ur": [
+        "محکمہ زراعت کے مشورے سے ایسی قسم لگائیں جو بیماری کا مقابلہ کرے۔",
+        "بوائی سے پہلے خود اگے ہوئے گندم کے پودے نکال دیں۔",
+        "نائٹروجن والی کھاد ضرورت سے زیادہ نہ دیں۔",
+        "سردیوں سے کٹائی تک ہر ہفتے کھیت دیکھیں۔"
+      ],
+      "ps": [
+        "د زراعت د دفتر په مشوره داسې قسم وکرئ چې د ناروغۍ مقابله کولی شي.",
+        "له کرلو مخکې په خپله راشنه شوي غنم وباسئ.",
+        "د نایټروجن سره له ضرورت نه زیاته مه اچوئ.",
+        "له ژمي نه تر لو پورې هره هفته پټی وګورئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "wheat_leaf_rust",
+    "crop": "wheat",
+    "name": {
+      "en": "Wheat leaf rust (brown rust)",
+      "ur": "گندم کے پتوں کی بھوری کنگی",
+      "ps": "د غنمو د پاڼو نسواري زنګ"
+    },
+    "cause": "fungus",
+    "symptoms": {
+      "en": [
+        "Small round orange-brown spots appear on the leaf.",
+        "The spots are scattered, not in lines.",
+        "Brown powder comes off on your fingers.",
+        "Badly affected leaves dry early."
+      ],
+      "ur": [
+        "پتے پر چھوٹے گول نارنجی بھورے دانے بنتے ہیں۔",
+        "دانے بکھرے ہوتے ہیں، قطاروں میں نہیں ہوتے۔",
+        "ہاتھ لگانے سے انگلیوں پر بھورا پاؤڈر لگتا ہے۔",
+        "زیادہ متاثرہ پتے جلدی سوکھ جاتے ہیں۔"
+      ],
+      "ps": [
+        "په پاڼه واړه ګردې نارنجي نسواري دانې جوړېږي.",
+        "دانې خورې ورې وي، په کرښو کې نه وي.",
+        "چې لاس پرې ووهئ، نسواري پوډر په ګوتو لګي.",
+        "ډېرې خرابې شوې پاڼې وختي وچېږي."
+      ]
+    },
+    "severity_guide": {
+      "mild": "A few brown spots, mostly on the lower leaves.",
+      "moderate": "Many brown spots on lower and middle leaves of many plants.",
+      "severe": "The top leaves are covered in brown spots and are drying."
+    },
+    "organic_treatment": {
+      "en": [
+        "Talk to an agricultural expert quickly.",
+        "Farm care cannot cure rust once it is in the field.",
+        "Look at all parts of the field and tell your neighbours.",
+        "Do not water more than the crop needs."
+      ],
+      "ur": [
+        "جلدی زرعی ماہر سے بات کریں۔",
+        "کنگی لگ جائے تو صرف کھیت کی دیکھ بھال سے ختم نہیں ہوتی۔",
+        "کھیت کے ہر حصے کو دیکھیں اور پڑوسی کسانوں کو بتائیں۔",
+        "فصل کو ضرورت سے زیادہ پانی نہ دیں۔"
+      ],
+      "ps": [
+        "ژر د کرنې له ماهر سره خبرې وکړئ.",
+        "چې زنګ ولګي، نو یوازې د پټي په پالنه نه ختمېږي.",
+        "د پټي هره برخه وګورئ او ګاونډیانو زمیندارو ته ووایئ.",
+        "فصل ته له ضرورت نه زیاتې اوبه مه ورکوئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Grow resistant varieties advised by the local agriculture office.",
+        "Remove wheat plants that grow on their own before sowing.",
+        "Do not give too much nitrogen fertilizer.",
+        "Sow on time. Do not sow late."
+      ],
+      "ur": [
+        "محکمہ زراعت کے مشورے سے ایسی قسم لگائیں جو بیماری کا مقابلہ کرے۔",
+        "بوائی سے پہلے خود اگے ہوئے گندم کے پودے نکال دیں۔",
+        "نائٹروجن والی کھاد ضرورت سے زیادہ نہ دیں۔",
+        "وقت پر بوائی کریں۔ دیر نہ کریں۔"
+      ],
+      "ps": [
+        "د زراعت د دفتر په مشوره داسې قسم وکرئ چې د ناروغۍ مقابله کولی شي.",
+        "له کرلو مخکې په خپله راشنه شوي غنم وباسئ.",
+        "د نایټروجن سره له ضرورت نه زیاته مه اچوئ.",
+        "په خپل وخت کر وکړئ. ناوخته یې مه کرئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "wheat_stem_rust",
+    "crop": "wheat",
+    "name": {
+      "en": "Wheat stem rust (black rust)",
+      "ur": "گندم کے تنے کی سیاہ کنگی",
+      "ps": "د غنمو د ډنډر تور زنګ"
+    },
+    "cause": "fungus",
+    "symptoms": {
+      "en": [
+        "Long dark red-brown spots appear on the stem.",
+        "The skin of the stem tears and feels rough.",
+        "The spots turn black near harvest.",
+        "Stems become weak and may fall. Grains stay thin."
+      ],
+      "ur": [
+        "تنے پر لمبے گہرے سرخی مائل بھورے دانے بنتے ہیں۔",
+        "تنے کا چھلکا پھٹ جاتا ہے اور کھردرا لگتا ہے۔",
+        "کٹائی کے قریب یہ دانے کالے ہو جاتے ہیں۔",
+        "تنے کمزور ہو کر گر سکتے ہیں۔ دانہ پتلا رہ جاتا ہے۔"
+      ],
+      "ps": [
+        "په ډنډر اوږدې دانې جوړېږي چې رنګ یې تور نسواري او لږ سور وي.",
+        "د ډنډر پوستکی وشلېږي او زیږ لګي.",
+        "لو ته نږدې دا دانې تورې شي.",
+        "ډنډرونه کمزوري شي او پرېوتی شي. د غنمو دانه نرۍ پاتې شي."
+      ]
+    },
+    "severity_guide": {
+      "mild": "A few rust spots on the stems of some plants.",
+      "moderate": "Rust spots on the stems of many plants, and spreading.",
+      "severe": "Stems are covered in rust spots, plants are falling or drying early."
+    },
+    "organic_treatment": {
+      "en": [
+        "Talk to an agricultural expert the same day. This rust spreads fast.",
+        "Farm care cannot cure rust once it is in the field.",
+        "Look at all parts of the field and tell your neighbours.",
+        "If the crop is ripe, harvest it without delay."
+      ],
+      "ur": [
+        "اسی دن زرعی ماہر سے بات کریں۔ یہ کنگی تیزی سے پھیلتی ہے۔",
+        "کنگی لگ جائے تو صرف کھیت کی دیکھ بھال سے ختم نہیں ہوتی۔",
+        "کھیت کے ہر حصے کو دیکھیں اور پڑوسی کسانوں کو بتائیں۔",
+        "فصل پک گئی ہو تو کٹائی میں دیر نہ کریں۔"
+      ],
+      "ps": [
+        "په هماغه ورځ د کرنې له ماهر سره خبرې وکړئ. دا زنګ ډېر ژر خورېږي.",
+        "چې زنګ ولګي، نو یوازې د پټي په پالنه نه ختمېږي.",
+        "د پټي هره برخه وګورئ او ګاونډیانو زمیندارو ته ووایئ.",
+        "که فصل پوخ وي، نو په لو کې ځنډ مه کوئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Grow resistant varieties advised by the local agriculture office.",
+        "Remove wheat plants that grow on their own before sowing.",
+        "Sow on time, so the crop ripens before the heat.",
+        "Do not give too much nitrogen fertilizer."
+      ],
+      "ur": [
+        "محکمہ زراعت کے مشورے سے ایسی قسم لگائیں جو بیماری کا مقابلہ کرے۔",
+        "بوائی سے پہلے خود اگے ہوئے گندم کے پودے نکال دیں۔",
+        "وقت پر بوائی کریں تاکہ فصل گرمی سے پہلے پک جائے۔",
+        "نائٹروجن والی کھاد ضرورت سے زیادہ نہ دیں۔"
+      ],
+      "ps": [
+        "د زراعت د دفتر په مشوره داسې قسم وکرئ چې د ناروغۍ مقابله کولی شي.",
+        "له کرلو مخکې په خپله راشنه شوي غنم وباسئ.",
+        "په خپل وخت کر وکړئ چې فصل له ګرمۍ مخکې پوخ شي.",
+        "د نایټروجن سره له ضرورت نه زیاته مه اچوئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "wheat_loose_smut",
+    "crop": "wheat",
+    "name": {
+      "en": "Wheat loose smut",
+      "ur": "گندم کی کھلی کانگیاری",
+      "ps": "د غنمو د وږو توره ناروغي"
+    },
+    "cause": "fungus",
+    "symptoms": {
+      "en": [
+        "Black powder fills the ear in place of grain.",
+        "Sick ears often come out a little early.",
+        "Wind blows the powder away. Only the bare stalk of the ear is left.",
+        "The plant looks healthy before the ear comes out."
+      ],
+      "ur": [
+        "بالی میں دانوں کی جگہ کالا پاؤڈر ہوتا ہے۔",
+        "بیمار بالیاں اکثر تھوڑا پہلے نکل آتی ہیں۔",
+        "ہوا پاؤڈر اڑا دیتی ہے۔ بالی کی صرف خالی ڈنڈی رہ جاتی ہے۔",
+        "بالی نکلنے سے پہلے پودا ٹھیک نظر آتا ہے۔"
+      ],
+      "ps": [
+        "په وږي کې د دانو په ځای تور پوډر وي.",
+        "ناروغه وږي اکثر لږ وختي راوځي.",
+        "باد دا پوډر یوسي. د وږي یوازې تش ډنډر پاتې شي.",
+        "د وږي له راوتلو مخکې بوټی روغ ښکاري."
+      ]
+    },
+    "severity_guide": {
+      "mild": "Only a few black ears in the whole field.",
+      "moderate": "Black ears are easy to see in many parts of the field.",
+      "severe": "Black ears are all over the field, and much grain is lost."
+    },
+    "organic_treatment": {
+      "en": [
+        "A sick ear cannot be cured. It will not make grain.",
+        "Gently cover black ears with a bag, then cut them off.",
+        "Take them out of the field and bury them deep.",
+        "Talk to an agricultural expert quickly about seed for next year."
+      ],
+      "ur": [
+        "بیمار بالی ٹھیک نہیں ہو سکتی۔ اس میں دانہ نہیں بنے گا۔",
+        "کالی بالی کو آرام سے تھیلی میں ڈھانپیں، پھر کاٹ لیں۔",
+        "انہیں کھیت سے باہر لے جا کر گہرا دبا دیں۔",
+        "اگلے سال کے بیج کے لیے جلدی زرعی ماہر سے بات کریں۔"
+      ],
+      "ps": [
+        "ناروغ وږی نه جوړېږي. په هغه کې به دانه ونه شي.",
+        "تور وږی ورو په کڅوړه کې پټ کړئ، بیا یې پرې کړئ.",
+        "له پټي نه یې بهر یوسئ او ژور یې ښخ کړئ.",
+        "د بل کال د تخم په اړه ژر د کرنې له ماهر سره خبرې وکړئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Sow clean, certified seed. This disease lives inside the seed.",
+        "Do not keep seed from a field that had black ears.",
+        "Grow resistant varieties advised by the local agriculture office.",
+        "Check the field when the ears come out."
+      ],
+      "ur": [
+        "صاف اور تصدیق شدہ بیج لگائیں۔ یہ بیماری بیج کے اندر رہتی ہے۔",
+        "جس کھیت میں کالی بالیاں ہوں، اس کا بیج نہ رکھیں۔",
+        "محکمہ زراعت کے مشورے سے ایسی قسم لگائیں جو بیماری کا مقابلہ کرے۔",
+        "جب بالیاں نکلیں تو کھیت دیکھیں۔"
+      ],
+      "ps": [
+        "پاک او تصدیق شوی تخم وکرئ. دا ناروغي د تخم دننه وي.",
+        "په کوم پټي کې چې تور وږي وو، د هغه تخم مه ساتئ.",
+        "د زراعت د دفتر په مشوره داسې قسم وکرئ چې د ناروغۍ مقابله کولی شي.",
+        "چې وږي راووځي، نو پټی وګورئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "wheat_powdery_mildew",
+    "crop": "wheat",
+    "name": {
+      "en": "Wheat powdery mildew",
+      "ur": "گندم کی سفوفی پھپھوندی",
+      "ps": "د غنمو سپینه پوډري ناروغي"
+    },
+    "cause": "fungus",
+    "symptoms": {
+      "en": [
+        "White powder patches appear on the leaves, like flour.",
+        "It often starts on the lower leaves.",
+        "Old patches turn grey, with small black dots.",
+        "Affected leaves turn yellow and dry."
+      ],
+      "ur": [
+        "پتوں پر آٹے جیسے سفید پاؤڈر کے دھبے بنتے ہیں۔",
+        "یہ اکثر نیچے والے پتوں سے شروع ہوتی ہے۔",
+        "پرانے دھبے سرمئی ہو جاتے ہیں اور ان پر چھوٹے کالے نقطے بنتے ہیں۔",
+        "متاثرہ پتے پیلے ہو کر سوکھ جاتے ہیں۔"
+      ],
+      "ps": [
+        "په پاڼو د اوړو په شان سپین پوډري داغونه جوړېږي.",
+        "دا اکثر له لاندې پاڼو نه شروع کېږي.",
+        "زاړه داغونه خړ شي او واړه تور ټکي پرې جوړ شي.",
+        "ناروغه پاڼې ژېړې شي او وچې شي."
+      ]
+    },
+    "severity_guide": {
+      "mild": "A few white patches on the lower leaves only.",
+      "moderate": "White patches on many leaves, moving up the plant.",
+      "severe": "White patches on the top leaves or ears, and lower leaves are drying."
+    },
+    "organic_treatment": {
+      "en": [
+        "Talk to an agricultural expert quickly.",
+        "Farm care can slow this disease, but does not cure it.",
+        "Do not give more nitrogen fertilizer now.",
+        "Do not water more than the crop needs."
+      ],
+      "ur": [
+        "جلدی زرعی ماہر سے بات کریں۔",
+        "کھیت کی دیکھ بھال اسے کم کر سکتی ہے، ختم نہیں کرتی۔",
+        "اب نائٹروجن والی کھاد اور نہ دیں۔",
+        "فصل کو ضرورت سے زیادہ پانی نہ دیں۔"
+      ],
+      "ps": [
+        "ژر د کرنې له ماهر سره خبرې وکړئ.",
+        "د پټي پالنه دا ناروغي کمولی شي، خو ختموي یې نه.",
+        "اوس د نایټروجن نوره سره مه اچوئ.",
+        "فصل ته له ضرورت نه زیاتې اوبه مه ورکوئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Grow resistant varieties advised by the local agriculture office.",
+        "Do not sow too thick. Let air pass between plants.",
+        "Do not give too much nitrogen fertilizer.",
+        "Change the crop next season, and remove wheat that grows on its own."
+      ],
+      "ur": [
+        "محکمہ زراعت کے مشورے سے ایسی قسم لگائیں جو بیماری کا مقابلہ کرے۔",
+        "بہت گھنی بوائی نہ کریں۔ پودوں کے بیچ ہوا گزرنے دیں۔",
+        "نائٹروجن والی کھاد ضرورت سے زیادہ نہ دیں۔",
+        "اگلی بار فصل بدلیں، اور خود اگی ہوئی گندم نکال دیں۔"
+      ],
+      "ps": [
+        "د زراعت د دفتر په مشوره داسې قسم وکرئ چې د ناروغۍ مقابله کولی شي.",
+        "ډېر ګڼ کر مه کوئ. د بوټو تر منځ هوا پرېږدئ.",
+        "د نایټروجن سره له ضرورت نه زیاته مه اچوئ.",
+        "بل ځل فصل بدل کړئ، او په خپله راشنه شوي غنم وباسئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "wheat_healthy",
+    "crop": "wheat",
+    "name": {
+      "en": "Healthy wheat",
+      "ur": "صحت مند گندم",
+      "ps": "روغ غنم"
+    },
+    "cause": "none",
+    "symptoms": {
+      "en": [
+        "Leaves are green and clean.",
+        "There are no spots or powder on the leaves.",
+        "Stems are strong and stand straight.",
+        "Ears are clean and filled with grain when it is time."
+      ],
+      "ur": [
+        "پتے ہرے اور صاف ہیں۔",
+        "پتوں پر کوئی دھبہ یا پاؤڈر نہیں ہے۔",
+        "تنے مضبوط اور سیدھے کھڑے ہیں۔",
+        "وقت آنے پر بالیاں صاف اور دانوں سے بھری ہوتی ہیں۔"
+      ],
+      "ps": [
+        "پاڼې شنې او پاکې وي.",
+        "په پاڼو داغ یا پوډر نه وي.",
+        "ډنډرونه مضبوط او نېغ ولاړ وي.",
+        "چې وخت یې راشي، وږي پاک او له دانو ډک وي."
+      ]
+    },
+    "severity_guide": {
+      "mild": "Not applicable",
+      "moderate": "Not applicable",
+      "severe": "Not applicable"
+    },
+    "organic_treatment": {
+      "en": [
+        "No treatment is needed.",
+        "Keep checking the field every week.",
+        "If you see spots or powder, talk to an agricultural expert."
+      ],
+      "ur": [
+        "علاج کی ضرورت نہیں ہے۔",
+        "ہر ہفتے کھیت دیکھتے رہیں۔",
+        "دھبے یا پاؤڈر نظر آئے تو زرعی ماہر سے بات کریں۔"
+      ],
+      "ps": [
+        "علاج ته ضرورت نشته.",
+        "هره هفته پټی ګورئ.",
+        "که داغونه یا پوډر ووینئ، د کرنې له ماهر سره خبرې وکړئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Sow clean, certified seed.",
+        "Grow resistant varieties advised by the local agriculture office.",
+        "Do not give too much nitrogen fertilizer.",
+        "Do not water more than the crop needs."
+      ],
+      "ur": [
+        "صاف اور تصدیق شدہ بیج لگائیں۔",
+        "محکمہ زراعت کے مشورے سے ایسی قسم لگائیں جو بیماری کا مقابلہ کرے۔",
+        "نائٹروجن والی کھاد ضرورت سے زیادہ نہ دیں۔",
+        "فصل کو ضرورت سے زیادہ پانی نہ دیں۔"
+      ],
+      "ps": [
+        "پاک او تصدیق شوی تخم وکرئ.",
+        "د زراعت د دفتر په مشوره داسې قسم وکرئ چې د ناروغۍ مقابله کولی شي.",
+        "د نایټروجن سره له ضرورت نه زیاته مه اچوئ.",
+        "فصل ته له ضرورت نه زیاتې اوبه مه ورکوئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "tomato_early_blight",
+    "crop": "tomato",
+    "name": {
+      "en": "Early blight",
+      "ur": "اگیتا جھلساؤ",
+      "ps": "وختي سوځېدنه"
+    },
+    "cause": "fungus",
+    "symptoms": {
+      "en": [
+        "Brown spots with rings inside them, like a target.",
+        "It starts on the old, lower leaves.",
+        "The leaf turns yellow around the spots, then dries and falls.",
+        "Dark sunken spots can come on the fruit near the stalk."
+      ],
+      "ur": [
+        "بھورے دھبے جن کے اندر گول دائرے ہوتے ہیں۔",
+        "بیماری پہلے نیچے والے پرانے پتوں پر آتی ہے۔",
+        "دھبوں کے گرد پتا پیلا ہوتا ہے، پھر سوکھ کر گر جاتا ہے۔",
+        "پھل پر ڈنڈی کے پاس کالے، دبے ہوئے دھبے آ سکتے ہیں۔"
+      ],
+      "ps": [
+        "نسواري داغونه چې دننه پکې ګردې کړۍ وي.",
+        "ناروغي اول په لاندینیو زړو پاڼو راځي.",
+        "د داغونو شاوخوا پاڼه ژېړه شي، بیا وچه شي او وغورځېږي.",
+        "په مېوه د ډنډر خوا ته تور، ننوتي داغونه راتلای شي."
+      ]
+    },
+    "severity_guide": {
+      "mild": "A few ringed spots on the lower leaves only.",
+      "moderate": "Spots on many lower and middle leaves, with yellowing and some leaf fall.",
+      "severe": "Most leaves are spotted or fallen, and stems or fruit are also affected."
+    },
+    "organic_treatment": {
+      "en": [
+        "Remove sick leaves and take them away from the field.",
+        "Water at the base of the plant, not over the leaves.",
+        "Remove weeds so air can pass between the plants.",
+        "If it keeps spreading, ask an agricultural expert soon."
+      ],
+      "ur": [
+        "بیمار پتے توڑ کر کھیت سے دور لے جائیں۔",
+        "پانی پودے کی جڑ میں دیں، پتوں پر نہ ڈالیں۔",
+        "جڑی بوٹیاں نکال دیں تاکہ پودوں میں ہوا گزرے۔",
+        "اگر بیماری پھیلتی رہے تو جلد زرعی ماہر سے پوچھیں۔"
+      ],
+      "ps": [
+        "ناروغه پاڼې وشکوئ او له پټي نه یې لرې یوسئ.",
+        "اوبه د بوټي بېخ ته ورکړئ، په پاڼو یې مه اچوئ.",
+        "واښه ترې وباسئ چې د بوټو ترمنځ هوا تېره شي.",
+        "که ناروغي خورېږي، ژر د کرنې له ماهر نه پوښتنه وکړئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Use clean seed and healthy seedlings.",
+        "Do not grow tomato, potato, chilli or brinjal in the same field for 2 to 3 years.",
+        "Tie plants to sticks and leave space between them so air can pass.",
+        "After harvest, clear old tomato plants out of the field."
+      ],
+      "ur": [
+        "صاف بیج اور صحت مند پنیری لگائیں۔",
+        "اسی کھیت میں دو سے تین سال تک ٹماٹر، آلو، مرچ یا بینگن نہ لگائیں۔",
+        "پودوں کو لکڑی کا سہارا دیں اور بیچ میں جگہ چھوڑیں تاکہ ہوا گزرے۔",
+        "فصل ختم ہونے پر ٹماٹر کے پرانے پودے کھیت سے نکال دیں۔"
+      ],
+      "ps": [
+        "پاک تخم او روغ نیالګي وکرئ.",
+        "په هماغه پټي کې له دوو نه تر درېیو کلونو پورې ټماټر، الوګان، مرچ یا تور بانجان مه کرئ.",
+        "بوټي په لرګیو پورې وتړئ او ترمنځ یې ځای پرېږدئ چې هوا پکې تېره شي.",
+        "چې فصل خلاص شي، د ټماټرو زاړه بوټي له پټي نه وباسئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "tomato_late_blight",
+    "crop": "tomato",
+    "name": {
+      "en": "Late blight",
+      "ur": "پچھیتا جھلساؤ",
+      "ps": "وروستۍ سوځېدنه"
+    },
+    "cause": "oomycete",
+    "symptoms": {
+      "en": [
+        "Large dark patches on leaves that look wet.",
+        "White mould under the leaf in cool, damp weather.",
+        "Brown or black patches on the stems.",
+        "Hard brown patches on the fruit."
+      ],
+      "ur": [
+        "پتوں پر بڑے گہرے دھبے جو گیلے لگتے ہیں۔",
+        "ٹھنڈے اور نم موسم میں پتے کے نیچے سفید پھپھوندی۔",
+        "تنے پر بھورے یا کالے دھبے۔",
+        "پھل پر سخت بھورے دھبے۔"
+      ],
+      "ps": [
+        "په پاڼو لوی تور داغونه چې لامده ښکاري.",
+        "په یخ او لوند موسم کې د پاڼې لاندې سپین پوپنک.",
+        "په ډنډرونو نسواري یا تور داغونه.",
+        "په مېوه کلک نسواري داغونه."
+      ]
+    },
+    "severity_guide": {
+      "mild": "A few dark, wet-looking patches on one or two plants. Act the same day, because it spreads very fast.",
+      "moderate": "Patches on many leaves or on several plants, or white mould under the leaves.",
+      "severe": "Stems and fruit are affected, and whole plants are turning brown and collapsing."
+    },
+    "organic_treatment": {
+      "en": [
+        "This disease spreads very fast. Call an agricultural expert today.",
+        "Pull out badly sick plants at once.",
+        "Put them in a closed bag or bury them deep, away from the field.",
+        "Check all the other plants every day."
+      ],
+      "ur": [
+        "یہ بیماری بہت تیزی سے پھیلتی ہے۔ آج ہی زرعی ماہر سے رابطہ کریں۔",
+        "زیادہ بیمار پودے فوراً نکال دیں۔",
+        "انہیں بند تھیلے میں ڈالیں یا کھیت سے دور گہرا دبا دیں۔",
+        "باقی سب پودے روزانہ دیکھیں۔"
+      ],
+      "ps": [
+        "دا ناروغي ډېره ژر خورېږي. هم نن د کرنې له ماهر سره خبرې وکړئ.",
+        "ډېر ناروغه بوټي سمدستي وباسئ.",
+        "په بنده کڅوړه کې یې واچوئ یا یې له پټي نه لرې ژور ښخ کړئ.",
+        "نور ټول بوټي هره ورځ وګورئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Do not plant tomato close to potato.",
+        "Tie plants to sticks and leave space between them so air can pass.",
+        "Water at the base of the plant, not over the leaves.",
+        "Remove old tomato and potato plants that grow by themselves."
+      ],
+      "ur": [
+        "ٹماٹر کو آلو کے قریب نہ لگائیں۔",
+        "پودوں کو لکڑی کا سہارا دیں اور بیچ میں جگہ چھوڑیں تاکہ ہوا گزرے۔",
+        "پانی پودے کی جڑ میں دیں، پتوں پر نہ ڈالیں۔",
+        "ٹماٹر اور آلو کے خود اگے ہوئے پرانے پودے نکال دیں۔"
+      ],
+      "ps": [
+        "ټماټر د الوګانو خوا ته مه کرئ.",
+        "بوټي په لرګیو پورې وتړئ او ترمنځ یې ځای پرېږدئ چې هوا پکې تېره شي.",
+        "اوبه د بوټي بېخ ته ورکړئ، په پاڼو یې مه اچوئ.",
+        "د ټماټرو او الوګانو هغه زاړه بوټي وباسئ چې پخپله راشنه شوي وي."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "tomato_leaf_curl_virus",
+    "crop": "tomato",
+    "name": {
+      "en": "Tomato leaf curl virus",
+      "ur": "ٹماٹر کے پتے مڑنے کا وائرس",
+      "ps": "د ټماټر د پاڼو د تاوېدو وایرس"
+    },
+    "cause": "virus",
+    "symptoms": {
+      "en": [
+        "Leaves curl and become small.",
+        "The edges of new leaves turn yellow.",
+        "The plant stays short and bushy.",
+        "Flowers fall and there is little fruit."
+      ],
+      "ur": [
+        "پتے مڑ جاتے ہیں اور چھوٹے رہ جاتے ہیں۔",
+        "نئے پتوں کے کنارے پیلے ہو جاتے ہیں۔",
+        "پودا چھوٹا اور جھاڑی جیسا رہ جاتا ہے۔",
+        "پھول گر جاتے ہیں اور پھل کم لگتا ہے۔"
+      ],
+      "ps": [
+        "پاڼې تاوې شي او وړې پاتې شي.",
+        "د نویو پاڼو څنډې ژېړې شي.",
+        "بوټی ټیټ او ګڼ پاتې شي.",
+        "ګلونه یې وغورځېږي او مېوه لږه ونیسي."
+      ]
+    },
+    "severity_guide": {
+      "mild": "Light curling and yellow edges on the new leaves of a few plants.",
+      "moderate": "Clear curling, small leaves and slow growth on several plants.",
+      "severe": "Plants are stunted and bushy, with very little or no fruit, across much of the field."
+    },
+    "organic_treatment": {
+      "en": [
+        "A sick plant cannot be cured. Pull it out early.",
+        "Put it in a closed bag and take it away from the field.",
+        "Look under the leaves for tiny white flies. They spread this disease.",
+        "If many plants are sick, ask an agricultural expert quickly."
+      ],
+      "ur": [
+        "بیمار پودا ٹھیک نہیں ہو سکتا۔ اسے جلدی نکال دیں۔",
+        "اسے بند تھیلے میں ڈال کر کھیت سے دور لے جائیں۔",
+        "پتوں کے نیچے چھوٹی سفید مکھی دیکھیں۔ یہی بیماری پھیلاتی ہے۔",
+        "اگر بہت پودے بیمار ہوں تو جلد زرعی ماہر سے پوچھیں۔"
+      ],
+      "ps": [
+        "ناروغ بوټی نه جوړېږي. ژر یې وباسئ.",
+        "په بنده کڅوړه کې یې واچوئ او له پټي نه یې لرې یوسئ.",
+        "د پاڼو لاندې واړه سپین مچان وګورئ. همدوی دا ناروغي خوروي.",
+        "که ډېر بوټي ناروغه وي، ژر د کرنې له ماهر نه پوښتنه وکړئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Grow seedlings under a fine insect net.",
+        "Plant only healthy seedlings. Ask for a variety that resists this virus.",
+        "Remove weeds in and around the field.",
+        "Do not plant new tomato next to an old, sick crop."
+      ],
+      "ur": [
+        "پنیری کو باریک جالی کے نیچے اگائیں۔",
+        "صرف صحت مند پنیری لگائیں۔ ایسی قسم مانگیں جو اس وائرس کا مقابلہ کرے۔",
+        "کھیت کے اندر اور آس پاس سے جڑی بوٹیاں نکالیں۔",
+        "نئے ٹماٹر پرانی بیمار فصل کے پاس نہ لگائیں۔"
+      ],
+      "ps": [
+        "نیالګي د نرۍ جالۍ لاندې لوی کړئ.",
+        "یوازې روغ نیالګي وکرئ. داسې قسم وغواړئ چې د دې وایرس مقابله کولی شي.",
+        "د پټي دننه او شاوخوا واښه وباسئ.",
+        "نوي ټماټر د زاړه ناروغه فصل خوا ته مه کرئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "tomato_septoria_leaf_spot",
+    "crop": "tomato",
+    "name": {
+      "en": "Septoria leaf spot",
+      "ur": "سیپٹوریا، پتوں کے دھبے",
+      "ps": "سپټوریا، د پاڼو داغونه"
+    },
+    "cause": "fungus",
+    "symptoms": {
+      "en": [
+        "Many small round spots on the leaves.",
+        "The spots are grey in the middle with a dark edge.",
+        "Tiny black dots can be seen inside the spots.",
+        "Lower leaves turn yellow and fall first."
+      ],
+      "ur": [
+        "پتوں پر بہت سے چھوٹے گول دھبے۔",
+        "دھبے بیچ سے سرمئی اور کنارے سے گہرے ہوتے ہیں۔",
+        "دھبوں کے اندر بہت چھوٹے کالے نقطے نظر آتے ہیں۔",
+        "نیچے والے پتے پہلے پیلے ہو کر گرتے ہیں۔"
+      ],
+      "ps": [
+        "په پاڼو ډېر واړه ګرد داغونه.",
+        "داغونه په منځ کې خړ وي او څنډې یې تورې وي.",
+        "د داغونو دننه ډېر واړه تور ټکي ښکاري.",
+        "لاندینۍ پاڼې اول ژېړې شي او وغورځېږي."
+      ]
+    },
+    "severity_guide": {
+      "mild": "Small spots on a few lower leaves only.",
+      "moderate": "Many spots on lower and middle leaves, and lower leaves are turning yellow.",
+      "severe": "Most leaves are spotted or fallen, and the fruit is open to the sun."
+    },
+    "organic_treatment": {
+      "en": [
+        "Remove sick leaves and take them away from the field.",
+        "Water at the base of the plant, not over the leaves.",
+        "Do not work among the plants when they are wet.",
+        "If it keeps spreading, ask an agricultural expert soon."
+      ],
+      "ur": [
+        "بیمار پتے توڑ کر کھیت سے دور لے جائیں۔",
+        "پانی پودے کی جڑ میں دیں، پتوں پر نہ ڈالیں۔",
+        "جب پودے گیلے ہوں تو ان میں کام نہ کریں۔",
+        "اگر بیماری پھیلتی رہے تو جلد زرعی ماہر سے پوچھیں۔"
+      ],
+      "ps": [
+        "ناروغه پاڼې وشکوئ او له پټي نه یې لرې یوسئ.",
+        "اوبه د بوټي بېخ ته ورکړئ، په پاڼو یې مه اچوئ.",
+        "چې بوټي لامده وي، کار پکې مه کوئ.",
+        "که ناروغي خورېږي، ژر د کرنې له ماهر نه پوښتنه وکړئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Use clean seed and healthy seedlings.",
+        "Do not grow tomato, potato, chilli or brinjal in the same field for 2 to 3 years.",
+        "Tie plants to sticks and leave space between them so air can pass.",
+        "After harvest, clear old tomato plants out of the field."
+      ],
+      "ur": [
+        "صاف بیج اور صحت مند پنیری لگائیں۔",
+        "اسی کھیت میں دو سے تین سال تک ٹماٹر، آلو، مرچ یا بینگن نہ لگائیں۔",
+        "پودوں کو لکڑی کا سہارا دیں اور بیچ میں جگہ چھوڑیں تاکہ ہوا گزرے۔",
+        "فصل ختم ہونے پر ٹماٹر کے پرانے پودے کھیت سے نکال دیں۔"
+      ],
+      "ps": [
+        "پاک تخم او روغ نیالګي وکرئ.",
+        "په هماغه پټي کې له دوو نه تر درېیو کلونو پورې ټماټر، الوګان، مرچ یا تور بانجان مه کرئ.",
+        "بوټي په لرګیو پورې وتړئ او ترمنځ یې ځای پرېږدئ چې هوا پکې تېره شي.",
+        "چې فصل خلاص شي، د ټماټرو زاړه بوټي له پټي نه وباسئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "tomato_bacterial_spot",
+    "crop": "tomato",
+    "name": {
+      "en": "Bacterial spot",
+      "ur": "بیکٹیریا والے دھبے",
+      "ps": "بکټریايي داغونه"
+    },
+    "cause": "bacteria",
+    "symptoms": {
+      "en": [
+        "Small dark spots on leaves that look wet at first.",
+        "The leaf turns yellow around the spots and dries.",
+        "Small, rough, raised brown spots on the fruit."
+      ],
+      "ur": [
+        "پتوں پر چھوٹے گہرے دھبے جو شروع میں گیلے لگتے ہیں۔",
+        "دھبوں کے گرد پتا پیلا ہو کر سوکھ جاتا ہے۔",
+        "پھل پر چھوٹے، کھردرے، ابھرے ہوئے بھورے دھبے۔"
+      ],
+      "ps": [
+        "په پاڼو واړه تور داغونه چې په سر کې لامده ښکاري.",
+        "د داغونو شاوخوا پاڼه ژېړه شي او وچه شي.",
+        "په مېوه واړه، زیږ، راوتلي نسواري داغونه."
+      ]
+    },
+    "severity_guide": {
+      "mild": "A few small dark spots on some leaves, and clean fruit.",
+      "moderate": "Spots on many leaves with yellowing, and a few spots on fruit.",
+      "severe": "Many leaves are dry or fallen, and many fruits have rough spots."
+    },
+    "organic_treatment": {
+      "en": [
+        "Remove badly sick plants and take them away from the field.",
+        "Do not work among the plants when they are wet.",
+        "Water at the base of the plant, not over the leaves.",
+        "Spots on leaves will not go away. Ask an agricultural expert quickly."
+      ],
+      "ur": [
+        "زیادہ بیمار پودے نکال کر کھیت سے دور لے جائیں۔",
+        "جب پودے گیلے ہوں تو ان میں کام نہ کریں۔",
+        "پانی پودے کی جڑ میں دیں، پتوں پر نہ ڈالیں۔",
+        "پتوں کے دھبے ختم نہیں ہوتے۔ جلد زرعی ماہر سے پوچھیں۔"
+      ],
+      "ps": [
+        "ډېر ناروغه بوټي وباسئ او له پټي نه یې لرې یوسئ.",
+        "چې بوټي لامده وي، کار پکې مه کوئ.",
+        "اوبه د بوټي بېخ ته ورکړئ، په پاڼو یې مه اچوئ.",
+        "د پاڼو داغونه نه ورکېږي. ژر د کرنې له ماهر نه پوښتنه وکړئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Use clean seed and healthy seedlings. This disease can come with seed.",
+        "Do not grow tomato, potato, chilli or brinjal in the same field for 2 to 3 years.",
+        "Wash your hands and tools after touching sick plants.",
+        "After harvest, clear old tomato plants out of the field."
+      ],
+      "ur": [
+        "صاف بیج اور صحت مند پنیری لگائیں۔ یہ بیماری بیج سے آ سکتی ہے۔",
+        "اسی کھیت میں دو سے تین سال تک ٹماٹر، آلو، مرچ یا بینگن نہ لگائیں۔",
+        "بیمار پودوں کو چھونے کے بعد ہاتھ اور اوزار دھوئیں۔",
+        "فصل ختم ہونے پر ٹماٹر کے پرانے پودے کھیت سے نکال دیں۔"
+      ],
+      "ps": [
+        "پاک تخم او روغ نیالګي وکرئ. دا ناروغي له تخم سره راتلای شي.",
+        "په هماغه پټي کې له دوو نه تر درېیو کلونو پورې ټماټر، الوګان، مرچ یا تور بانجان مه کرئ.",
+        "ناروغه بوټو ته تر لاس وړلو وروسته لاسونه او سامان ووینځئ.",
+        "چې فصل خلاص شي، د ټماټرو زاړه بوټي له پټي نه وباسئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "tomato_healthy",
+    "crop": "tomato",
+    "name": {
+      "en": "Healthy tomato",
+      "ur": "صحت مند ٹماٹر",
+      "ps": "روغ ټماټر"
+    },
+    "cause": "none",
+    "symptoms": {
+      "en": [
+        "Leaves are green and open.",
+        "There are no spots or mould on the leaves.",
+        "The stem is strong and new leaves are growing."
+      ],
+      "ur": [
+        "پتے سبز اور کھلے ہوئے ہیں۔",
+        "پتوں پر دھبے یا پھپھوندی نہیں ہے۔",
+        "تنا مضبوط ہے اور نئے پتے نکل رہے ہیں۔"
+      ],
+      "ps": [
+        "پاڼې شنې او خلاصې دي.",
+        "په پاڼو داغونه یا پوپنک نشته.",
+        "ډنډر یې کلک دی او نوې پاڼې کوي."
+      ]
+    },
+    "severity_guide": {
+      "mild": "Not applicable",
+      "moderate": "Not applicable",
+      "severe": "Not applicable"
+    },
+    "organic_treatment": {
+      "en": [
+        "No treatment is needed.",
+        "Keep checking your plants two times a week.",
+        "If you see spots or curled leaves, take a new photo."
+      ],
+      "ur": [
+        "علاج کی ضرورت نہیں۔",
+        "ہفتے میں دو بار پودے دیکھتے رہیں۔",
+        "اگر دھبے یا مڑے ہوئے پتے نظر آئیں تو نئی تصویر لیں۔"
+      ],
+      "ps": [
+        "علاج ته ضرورت نشته.",
+        "په هفته کې دوه ځله خپل بوټي ګورئ.",
+        "که داغونه یا تاوې پاڼې مو ولیدې، نوی عکس واخلئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Water at the base of the plant, not over the leaves.",
+        "Tie plants to sticks and leave space between them so air can pass.",
+        "Remove weeds from the field.",
+        "Do not grow tomato, potato, chilli or brinjal in the same field for 2 to 3 years."
+      ],
+      "ur": [
+        "پانی پودے کی جڑ میں دیں، پتوں پر نہ ڈالیں۔",
+        "پودوں کو لکڑی کا سہارا دیں اور بیچ میں جگہ چھوڑیں تاکہ ہوا گزرے۔",
+        "کھیت سے جڑی بوٹیاں نکالتے رہیں۔",
+        "اسی کھیت میں دو سے تین سال تک ٹماٹر، آلو، مرچ یا بینگن نہ لگائیں۔"
+      ],
+      "ps": [
+        "اوبه د بوټي بېخ ته ورکړئ، په پاڼو یې مه اچوئ.",
+        "بوټي په لرګیو پورې وتړئ او ترمنځ یې ځای پرېږدئ چې هوا پکې تېره شي.",
+        "له پټي نه واښه وباسئ.",
+        "په هماغه پټي کې له دوو نه تر درېیو کلونو پورې ټماټر، الوګان، مرچ یا تور بانجان مه کرئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "potato_early_blight",
+    "crop": "potato",
+    "name": {
+      "en": "Potato early blight",
+      "ur": "آلو کا اگیتا جھلساؤ",
+      "ps": "د الو وختي سوځېدنه"
+    },
+    "cause": "fungus",
+    "symptoms": {
+      "en": [
+        "Dark brown spots appear on the leaves.",
+        "The spots have rings inside them, like a target.",
+        "The old lower leaves are affected first.",
+        "The leaf turns yellow around the spots, then dries."
+      ],
+      "ur": [
+        "پتوں پر گہرے بھورے دھبے بنتے ہیں۔",
+        "دھبوں کے اندر گول گول دائرے نظر آتے ہیں۔",
+        "پہلے نیچے والے پرانے پتے متاثر ہوتے ہیں۔",
+        "دھبوں کے گرد پتا پیلا ہوتا ہے، پھر سوکھ جاتا ہے۔"
+      ],
+      "ps": [
+        "په پاڼو تور نسواري داغونه پیدا کېږي.",
+        "د داغونو دننه ګردې کړۍ ښکاري.",
+        "ناروغي لومړی په لاندینیو زړو پاڼو راځي.",
+        "د داغونو شاوخوا پاڼه ژېړه شي، بیا وچه شي."
+      ]
+    },
+    "severity_guide": {
+      "mild": "A few spots on the lower, older leaves only.",
+      "moderate": "Spots on many leaves, with yellowing moving up the plant.",
+      "severe": "Most leaves are spotted, yellow or dry, and leaves are dying early."
+    },
+    "organic_treatment": {
+      "en": [
+        "Remove the badly spotted lower leaves when the plants are dry.",
+        "Take the removed leaves far away from the field.",
+        "Water the soil, not the leaves.",
+        "If the disease keeps spreading, talk to an agricultural expert."
+      ],
+      "ur": [
+        "جب پودے خشک ہوں تو زیادہ دھبوں والے نچلے پتے توڑ دیں۔",
+        "توڑے ہوئے پتے کھیت سے دور لے جائیں۔",
+        "پانی مٹی کو دیں، پتوں پر نہ ڈالیں۔",
+        "اگر بیماری پھیلتی رہے تو زرعی ماہر سے بات کریں۔"
+      ],
+      "ps": [
+        "چې بوټي وچ وي، نو ډېرې داغي لاندینۍ پاڼې ترې لرې کړئ.",
+        "شکول شوې پاڼې له پټي نه لرې یوسئ.",
+        "اوبه خاورې ته ورکړئ، په پاڼو یې مه اچوئ.",
+        "که ناروغي خورېږي، نو د کرنې له ماهر سره خبرې وکړئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Do not grow potato or tomato in the same field for two to three years.",
+        "Plant only certified, clean and healthy seed potatoes.",
+        "Leave enough space between plants so air can pass.",
+        "After harvest, clear old leaves and stems from the field."
+      ],
+      "ur": [
+        "ایک ہی کھیت میں دو سے تین سال تک آلو یا ٹماٹر نہ لگائیں۔",
+        "صرف تصدیق شدہ، صاف اور صحت مند بیج والے آلو لگائیں۔",
+        "پودوں کے درمیان مناسب فاصلہ رکھیں تاکہ ہوا گزر سکے۔",
+        "فصل اٹھانے کے بعد پرانے پتے اور تنے کھیت سے صاف کریں۔"
+      ],
+      "ps": [
+        "په هماغه پټي کې تر دوو درېو کالو پورې الو یا ټماټر مه کرئ.",
+        "یوازې تصدیق شوي، پاک او روغ تخمي الو وکرئ.",
+        "د بوټو ترمنځ کافي ځای پرېږدئ چې هوا پکې تېره شي.",
+        "د فصل له راټولولو وروسته زړې پاڼې او ډنډرونه له پټي نه پاک کړئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "potato_late_blight",
+    "crop": "potato",
+    "name": {
+      "en": "Potato late blight",
+      "ur": "آلو کا پچھیتا جھلساؤ",
+      "ps": "د الو وروستۍ سوځېدنه"
+    },
+    "cause": "oomycete",
+    "symptoms": {
+      "en": [
+        "Dark, wet-looking patches appear on the leaves.",
+        "In wet weather, white growth appears under the leaf.",
+        "Stems turn dark brown or black, and plants die quickly.",
+        "Potatoes get brown patches and rot."
+      ],
+      "ur": [
+        "پتوں پر گہرے، گیلے نظر آنے والے دھبے بنتے ہیں۔",
+        "نم موسم میں پتے کے نیچے سفید روئی جیسی تہہ نظر آتی ہے۔",
+        "تنے گہرے بھورے یا کالے ہو جاتے ہیں اور پودے جلدی مر جاتے ہیں۔",
+        "آلوؤں پر بھورے دھبے پڑتے ہیں اور وہ گل جاتے ہیں۔"
+      ],
+      "ps": [
+        "په پاڼو تور داغونه پیدا شي چې لامده ښکاري.",
+        "په لوند موسم کې د پاڼې لاندې سپین پوپنک ښکاري.",
+        "ډنډرونه تور نسواري یا تور شي او بوټي ژر مړه شي.",
+        "په الوګانو نسواري داغونه پیدا شي او خوسا شي."
+      ]
+    },
+    "severity_guide": {
+      "mild": "A few dark, wet-looking patches on a few plants. Act the same day, because it spreads very fast.",
+      "moderate": "Patches on many leaves, with white growth under leaves in wet weather.",
+      "severe": "Stems are black, plants are collapsing, or whole parts of the field are dying."
+    },
+    "organic_treatment": {
+      "en": [
+        "This disease spreads very fast. Contact an agricultural expert today.",
+        "Pull out sick plants, take them far away from the field, and bury them deep.",
+        "Do not wet the leaves, and do not let water stand in the field.",
+        "Do not store sick potatoes with healthy ones."
+      ],
+      "ur": [
+        "یہ بیماری بہت تیزی سے پھیلتی ہے۔ آج ہی زرعی ماہر سے رابطہ کریں۔",
+        "بیمار پودے نکالیں، کھیت سے دور لے جائیں اور گہرا دبا دیں۔",
+        "پتوں کو گیلا نہ کریں اور کھیت میں پانی کھڑا نہ ہونے دیں۔",
+        "بیمار آلو صحت مند آلوؤں کے ساتھ نہ رکھیں۔"
+      ],
+      "ps": [
+        "دا ناروغي ډېره ژر خورېږي. هم نن د کرنې له ماهر سره خبرې وکړئ.",
+        "ناروغه بوټي وباسئ، له پټي نه یې لرې یوسئ او ژور یې ښخ کړئ.",
+        "پاڼې مه لمدوئ او په پټي کې اوبه ولاړې مه پرېږدئ.",
+        "ناروغه الو له روغو الوګانو سره یو ځای مه ساتئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Plant only certified, clean and healthy seed potatoes.",
+        "Remove leftover potatoes and potato plants that grow by themselves.",
+        "Leave space between plants, and pile soil well over the potatoes.",
+        "In cool, wet weather, check the field every day."
+      ],
+      "ur": [
+        "صرف تصدیق شدہ، صاف اور صحت مند بیج والے آلو لگائیں۔",
+        "پچھلی فصل کے بچے ہوئے آلو اور خود اگنے والے پودے نکال دیں۔",
+        "پودوں میں فاصلہ رکھیں اور آلوؤں پر اچھی طرح مٹی چڑھائیں۔",
+        "ٹھنڈے اور نم موسم میں روزانہ کھیت دیکھیں۔"
+      ],
+      "ps": [
+        "یوازې تصدیق شوي، پاک او روغ تخمي الو وکرئ.",
+        "د تېر فصل پاتې الو او په خپله راټوکېدلي بوټي لرې کړئ.",
+        "د بوټو ترمنځ ځای پرېږدئ او په الوګانو ښه خاوره واچوئ.",
+        "په یخ او لوند موسم کې هره ورځ پټی وګورئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "potato_common_scab",
+    "crop": "potato",
+    "name": {
+      "en": "Potato common scab",
+      "ur": "آلو کا کھرنڈ",
+      "ps": "د الو ګر"
+    },
+    "cause": "bacteria",
+    "symptoms": {
+      "en": [
+        "Rough, brown, corky patches appear on the potato skin.",
+        "The patches can be raised or make small pits.",
+        "Leaves and stems usually look healthy.",
+        "You usually see the disease only when you dig the potatoes."
+      ],
+      "ur": [
+        "آلو کے چھلکے پر کھردرے بھورے کھرنڈ بنتے ہیں۔",
+        "کھرنڈ ابھرے ہوئے ہو سکتے ہیں یا چھوٹے گڑھے بنا سکتے ہیں۔",
+        "پتے اور تنے عام طور پر صحت مند نظر آتے ہیں۔",
+        "یہ بیماری عام طور پر آلو نکالتے وقت ہی نظر آتی ہے۔"
+      ],
+      "ps": [
+        "د الو په پوستکي زیږ نسواري داغونه پیدا شي.",
+        "دا داغونه راپورته وي یا واړه کندې جوړوي.",
+        "پاڼې او ډنډرونه اکثر روغ ښکاري.",
+        "دا ناروغي اکثر هله ښکاري چې الو له خاورې راوباسئ."
+      ]
+    },
+    "severity_guide": {
+      "mild": "A few small rough patches on the skin.",
+      "moderate": "Rough patches cover up to about half of the skin on many potatoes.",
+      "severe": "Most of the skin is covered, or there are deep pits, and potatoes are hard to sell."
+    },
+    "organic_treatment": {
+      "en": [
+        "Scab marks do not go away. Work to protect the next potatoes.",
+        "While potatoes are forming, keep the soil evenly moist, but not flooded.",
+        "Sort out the scabby potatoes, and do not use them as seed.",
+        "If many potatoes are affected, talk to an agricultural expert."
+      ],
+      "ur": [
+        "کھرنڈ کے نشان ختم نہیں ہوتے۔ اگلی فصل کو بچانے کی کوشش کریں۔",
+        "جب آلو بن رہے ہوں تو مٹی میں برابر نمی رکھیں، مگر پانی کھڑا نہ ہو۔",
+        "کھرنڈ والے آلو الگ کریں اور انہیں بیج کے لیے استعمال نہ کریں۔",
+        "اگر بہت سے آلو متاثر ہوں تو زرعی ماہر سے بات کریں۔"
+      ],
+      "ps": [
+        "د ګر داغونه نه ختمېږي. د راتلونکي فصل د ساتلو کوشش وکړئ.",
+        "چې الو جوړېږي، خاوره یو شان لمده ساتئ، خو اوبه پکې مه دروئ.",
+        "ګر وهلي الو جلا کړئ او د تخم لپاره یې مه کاروئ.",
+        "که ډېر الو ناروغه وي، نو د کرنې له ماهر سره خبرې وکړئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Plant only certified seed potatoes that have no scab.",
+        "Do not grow potato in the same field every year. Change the crop.",
+        "Do not let the soil dry out when small potatoes start to form.",
+        "Ask an agricultural expert for potato types that get less scab."
+      ],
+      "ur": [
+        "صرف تصدیق شدہ بیج والے آلو لگائیں جن پر کھرنڈ نہ ہو۔",
+        "ہر سال ایک ہی کھیت میں آلو نہ لگائیں۔ فصل بدلتے رہیں۔",
+        "جب چھوٹے آلو بننا شروع ہوں تو مٹی کو خشک نہ ہونے دیں۔",
+        "زرعی ماہر سے آلو کی ایسی قسم پوچھیں جسے کھرنڈ کم لگتا ہو۔"
+      ],
+      "ps": [
+        "یوازې تصدیق شوي تخمي الو وکرئ چې ګر پرې نه وي.",
+        "هر کال په یوه پټي کې الو مه کرئ. فصل بدلوئ.",
+        "چې واړه الو جوړېدل شروع کړي، خاوره وچېدو ته مه پرېږدئ.",
+        "د کرنې له ماهر نه د الو داسې قسم وپوښتئ چې ګر پرې کم راځي."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "potato_blackleg",
+    "crop": "potato",
+    "name": {
+      "en": "Potato blackleg",
+      "ur": "آلو کے تنے کی کالی سڑن",
+      "ps": "د الو د ډنډر تور خوسا کېدل"
+    },
+    "cause": "bacteria",
+    "symptoms": {
+      "en": [
+        "The stem turns black and slimy near the soil.",
+        "Leaves turn yellow and curl upward.",
+        "The plant stays small, wilts and pulls out easily.",
+        "Potatoes become soft, rot and smell bad."
+      ],
+      "ur": [
+        "مٹی کے قریب تنا کالا اور لیس دار ہو جاتا ہے۔",
+        "پتے پیلے ہو کر اوپر کی طرف مڑ جاتے ہیں۔",
+        "پودا چھوٹا رہتا ہے، مرجھاتا ہے اور آسانی سے اکھڑ جاتا ہے۔",
+        "آلو نرم ہو کر گل جاتے ہیں اور بدبو دیتے ہیں۔"
+      ],
+      "ps": [
+        "خاورې ته نږدې ډنډر تور او سرېښناک شي.",
+        "پاڼې ژېړې شي او پاس خوا ته تاو شي.",
+        "بوټی وړوکی پاتې شي، مړاوی شي او په اسانه راوځي.",
+        "الو نرم او خوسا شي او بد بوی کوي."
+      ]
+    },
+    "severity_guide": {
+      "mild": "One or two plants are yellow, with a black stem base.",
+      "moderate": "Several plants in different places have black stems and are wilting.",
+      "severe": "Many plants are dead or falling over, or potatoes are rotting in the soil."
+    },
+    "organic_treatment": {
+      "en": [
+        "Sick plants do not recover. Pull them out with their potatoes.",
+        "Take the sick plants far away from the field and bury them deep.",
+        "Drain standing water, and do not water too much.",
+        "Wash your hands and tools, and contact an agricultural expert quickly."
+      ],
+      "ur": [
+        "بیمار پودے ٹھیک نہیں ہوتے۔ انہیں آلوؤں سمیت نکال دیں۔",
+        "بیمار پودے کھیت سے دور لے جائیں اور گہرا دبا دیں۔",
+        "کھڑا پانی نکال دیں اور زیادہ پانی نہ دیں۔",
+        "ہاتھ اور اوزار دھوئیں اور جلد زرعی ماہر سے رابطہ کریں۔"
+      ],
+      "ps": [
+        "ناروغه بوټي نه جوړېږي. له الوګانو سره یې وباسئ.",
+        "ناروغه بوټي له پټي نه لرې یوسئ او ژور یې ښخ کړئ.",
+        "ولاړې اوبه وباسئ او ډېرې اوبه مه ورکوئ.",
+        "لاسونه او د کار سامان ووینځئ او ژر د کرنې له ماهر سره خبرې وکړئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Plant only certified, clean and healthy seed potatoes.",
+        "Do not plant in cold, very wet soil.",
+        "Dig potatoes carefully, so they do not get cuts.",
+        "Store only dry, healthy potatoes in a cool place with air."
+      ],
+      "ur": [
+        "صرف تصدیق شدہ، صاف اور صحت مند بیج والے آلو لگائیں۔",
+        "ٹھنڈی اور بہت گیلی مٹی میں آلو نہ لگائیں۔",
+        "آلو احتیاط سے نکالیں تاکہ وہ زخمی نہ ہوں۔",
+        "صرف خشک اور صحت مند آلو ٹھنڈی اور ہوا دار جگہ پر رکھیں۔"
+      ],
+      "ps": [
+        "یوازې تصدیق شوي، پاک او روغ تخمي الو وکرئ.",
+        "په یخه او ډېره لمده خاوره کې الو مه کرئ.",
+        "الو په پام راوباسئ چې زخمي نه شي.",
+        "یوازې وچ او روغ الو په یخ ځای کې وساتئ چې هوا پکې لګي."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  },
+  {
+    "id": "potato_healthy",
+    "crop": "potato",
+    "name": {
+      "en": "Healthy potato",
+      "ur": "صحت مند آلو",
+      "ps": "روغ الو"
+    },
+    "cause": "none",
+    "symptoms": {
+      "en": [
+        "Leaves are green and have no spots.",
+        "Stems are strong and green, with no black parts.",
+        "The plant stands well and is not wilting."
+      ],
+      "ur": [
+        "پتے ہرے ہیں اور ان پر دھبے نہیں ہیں۔",
+        "تنے مضبوط اور ہرے ہیں اور کہیں سے کالے نہیں۔",
+        "پودا سیدھا کھڑا ہے اور مرجھایا ہوا نہیں ہے۔"
+      ],
+      "ps": [
+        "پاڼې شنې دي او داغونه پرې نشته.",
+        "ډنډرونه کلک او شنه دي او تور ځایونه نه لري.",
+        "بوټی نېغ ولاړ دی او مړاوی نه دی."
+      ]
+    },
+    "severity_guide": {
+      "mild": "Not applicable",
+      "moderate": "Not applicable",
+      "severe": "Not applicable"
+    },
+    "organic_treatment": {
+      "en": [
+        "Your plant looks healthy. No treatment is needed.",
+        "Keep checking the leaves every few days.",
+        "If you see new spots, take another photo or ask an agricultural expert."
+      ],
+      "ur": [
+        "آپ کا پودا صحت مند لگ رہا ہے۔ علاج کی ضرورت نہیں۔",
+        "ہر چند دن بعد پتے دیکھتے رہیں۔",
+        "اگر نئے دھبے نظر آئیں تو دوبارہ تصویر لیں یا زرعی ماہر سے پوچھیں۔"
+      ],
+      "ps": [
+        "ستاسو بوټی روغ ښکاري. علاج ته ضرورت نشته.",
+        "هره څو ورځې وروسته پاڼې ګورئ.",
+        "که نوي داغونه مو ولیدل، بیا عکس واخلئ یا د کرنې له ماهر نه وپوښتئ."
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Water evenly, and do not let water stand in the field.",
+        "Pile soil around the plants so the potatoes stay covered.",
+        "Keep the field free of weeds.",
+        "Change the crop in this field next season."
+      ],
+      "ur": [
+        "پانی برابر دیں اور کھیت میں پانی کھڑا نہ ہونے دیں۔",
+        "پودوں کے گرد مٹی چڑھائیں تاکہ آلو ڈھکے رہیں۔",
+        "کھیت کو جڑی بوٹیوں سے صاف رکھیں۔",
+        "اگلے موسم میں اس کھیت میں دوسری فصل لگائیں۔"
+      ],
+      "ps": [
+        "اوبه یو شان ورکوئ او په پټي کې یې ولاړې مه پرېږدئ.",
+        "د بوټو شاوخوا خاوره واچوئ چې الو پټ پاتې شي.",
+        "پټی له وښو نه پاک ساتئ.",
+        "په راتلونکي موسم کې په دې پټي کې بل فصل وکرئ."
+      ]
+    },
+    "chemical_treatment": [],
+    "verified": false,
+    "verified_by": "",
+    "translation_reviewed": false,
+    "translation_note": "needs review by a native speaker",
+    "sources": []
+  }
+]

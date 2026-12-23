@@ -1,0 +1,41 @@
+rules_version = '2';
+
+// The app talks to our API, not to Firestore. The API uses the Admin SDK, which skips these
+// rules. They are a second lock: everything is closed, and only a few reads are open.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function isAssignedExpert(expertId) {
+      return request.auth != null && request.auth.token.get('role', '') == 'expert'
+          && request.auth.uid == expertId;
+    }
+
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+    }
+
+    match /diagnoses/{id} {
+      // An owner cannot read an uncertain result directly, because the record also holds the
+      // AI's unsure guess. The API hides that guess.
+      allow read: if isOwner(resource.data.uid)
+          && resource.data.status in ['strong_match', 'likely'];
+      // The expert request has the same id as its diagnosis.
+      allow get: if isAssignedExpert(
+          get(/databases/$(database)/documents/expert_requests/$(id)).data.expert_id);
+    }
+
+    match /expert_requests/{id} {
+      allow read: if isOwner(resource.data.uid) || isAssignedExpert(resource.data.expert_id);
+    }
+
+    match /feedback/{id} {
+      allow read: if isOwner(resource.data.uid);
+    }
+
+    // No other rule matches, so everything else is denied, and so is every write.
+  }
+}
